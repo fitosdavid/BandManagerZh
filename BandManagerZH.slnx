@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BandApi/BandApi.csproj" />
+  <Project Path="BandForms/BandForms.csproj" />
+</Solution>

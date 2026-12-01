@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Fesztivál Booker - Zenekarok</title>
+    <script src="vizsga.js" defer></script>
+</head>
+<body>
+    <h1>Fesztivál Booker - Fellépők</h1>
+
+    <div id="banner"></div>
+
+    <p>
+        <input id="nev" type="text" placeholder="Zenekar neve" />
+        <input id="mufaj" type="text" placeholder="Műfaj" />
+        <input id="ev" type="number" placeholder="Alakulás éve" />
+        <input id="orszag" type="text" placeholder="Ország" />
+        <label> <input id="aktiv" type="checkbox" placeholder="Aktív" /> Aktív</label>
+        <button id="ujBandaGomb">Rögzítés</button>
+    </p>
+
+    <p> <button id="megjelenitoGomb"> Összes zenekar megjelenítése</button></p>
+
+
+    <!-- Táblázat felépítése -->
+
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Név</th>
+                <th>Műfaj</th>
+                <th>Év</th>
+                <th>Ország</th>
+                <th>Aktív</th>
+            </tr>
+        </thead>
+        <tbody id="tb_bandak"></tbody>
+    </table>
+
+
+
+</body>
+</html>
